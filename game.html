@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MVP Tetris</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app">
+    <h1>Tetris</h1>
+    <p class="score">Score: <span id="score">0</span></p>
+    <canvas id="game" width="300" height="600" aria-label="Tetris game board"></canvas>
+    <p id="status" class="status" aria-live="polite"></p>
+    <p class="hint">Controls: Left/Right to move, Up to rotate, Down to soft drop.</p>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
